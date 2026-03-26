@@ -1,0 +1,4 @@
+pip install -r requirements.txt
+python scrape_transit_catalog.py --year 2026 --out D:\SAMUEL_PROJECTS\transit\output
+# or
+python scrape_transit_catalog.py --cookie "YOUR_COOKIE_VALUE" --build-number "BUILD_FROM_DEVTOOLS"
